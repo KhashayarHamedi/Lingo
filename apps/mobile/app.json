@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Morph",
+    "slug": "morph",
+    "version": "1.0.0",
+    "scheme": "morph",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": { "image": "./assets/splash-icon.png", "resizeMode": "contain", "backgroundColor": "#7c3aed" },
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.morph.app" },
+    "android": { "adaptiveIcon": { "foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#7c3aed" }, "package": "com.morph.app" },
+    "plugins": ["expo-router"]
+  }
+}
